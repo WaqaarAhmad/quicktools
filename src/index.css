@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .tool-input {
+    @apply w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900
+           placeholder-gray-400 focus:border-brand-500 focus:outline-none focus:ring-2
+           focus:ring-brand-500/20 transition-colors resize-none font-sans;
+  }
+  .tool-btn {
+    @apply inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-4 py-2
+           text-sm font-medium text-gray-700 hover:bg-gray-50 hover:border-gray-300
+           active:scale-95 transition-all cursor-pointer select-none;
+  }
+  .tool-btn-primary {
+    @apply inline-flex items-center gap-2 rounded-lg bg-brand-500 px-4 py-2
+           text-sm font-medium text-white hover:bg-brand-600
+           active:scale-95 transition-all cursor-pointer select-none;
+  }
+  .result-box {
+    @apply w-full rounded-xl border border-gray-100 bg-gray-50 px-4 py-3 text-sm
+           font-mono text-gray-800 break-all leading-relaxed;
+  }
+  .copy-btn {
+    @apply inline-flex items-center gap-1.5 rounded-lg border border-gray-200 bg-white
+           px-3 py-1.5 text-xs font-medium text-gray-600 hover:bg-gray-50
+           active:scale-95 transition-all cursor-pointer;
+  }
+  .section-label {
+    @apply text-xs font-medium text-gray-500 uppercase tracking-wider mb-2;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-gray-100 p-5;
+  }
+}
