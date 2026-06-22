@@ -7,6 +7,8 @@ import HashGenerator from './pages/tools/HashGenerator.jsx'
 import PasswordGenerator from './pages/tools/PasswordGenerator.jsx'
 import JsonFormatter from './pages/tools/JsonFormatter.jsx'
 import PercentageCalculator from './pages/tools/PercentageCalculator.jsx'
+import CurrencyConverter from './pages/tools/CurrencyConverter.jsx'
+import MeasurementConverter from './pages/tools/MeasurementConverter.jsx'
 
 export default function App() {
   return (
@@ -19,7 +21,9 @@ export default function App() {
           <Route path="tools/hash-generator"        element={<HashGenerator />} />
           <Route path="tools/password-generator"    element={<PasswordGenerator />} />
           <Route path="tools/json-formatter"        element={<JsonFormatter />} />
-          <Route path="tools/percentage-calculator" element={<PercentageCalculator />} />
+          <Route path="tools/percentage-calculator"  element={<PercentageCalculator />} />
+          <Route path="tools/currency-converter"     element={<CurrencyConverter />} />
+          <Route path="tools/measurement-converter"  element={<MeasurementConverter />} />
           <Route path="*" element={
             <div className="text-center py-24">
               <p className="text-5xl mb-4">🔧</p>

@@ -59,6 +59,26 @@ export const TOOLS = [
     keywords: ['percentage', 'percent', 'percent calculator', 'percentage increase', 'discount'],
     popular: true,
   },
+  {
+    id: 'currency-converter',
+    name: 'Currency Converter',
+    description: 'Live exchange rates for 160+ currencies. Convert USD, EUR, GBP, PKR, AED and more.',
+    category: 'Convert',
+    icon: '💱',
+    path: '/tools/currency-converter',
+    keywords: ['currency', 'exchange rate', 'forex', 'usd to pkr', 'dollar to rupee', 'money converter'],
+    popular: true,
+  },
+  {
+    id: 'measurement-converter',
+    name: 'Measurement Converter',
+    description: 'Convert length, weight, temperature, area, volume, speed, and data units.',
+    category: 'Convert',
+    icon: '📐',
+    path: '/tools/measurement-converter',
+    keywords: ['unit converter', 'length', 'weight', 'temperature', 'km to miles', 'kg to lbs', 'celsius to fahrenheit'],
+    popular: true,
+  },
 ]
 
 export const CATEGORIES = [...new Set(TOOLS.map(t => t.category))]
